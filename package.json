@@ -1,0 +1,1 @@
+{"description":"One brutally funny warning-label sentence, written in the voice of a machine that has been watching its human owner. make.fun entry.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"machine-warning-labels-entry","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
